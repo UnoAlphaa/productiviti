@@ -3,7 +3,7 @@ import {createProduct, deleteProduct, getAllProducts, getProductById, getMyProdu
 
 
 export const useProducts =  () => {
-    const result = useQuery({querykey:["products"], queryFn:getAllProducts});
+    const result = useQuery({queryKey:["products"], queryFn:getAllProducts});
     return result;
 }
 
